@@ -4,7 +4,7 @@
 
 A fast, notepad-styled to-do app that speaks English, Spanish and Portuguese. Built with React, TypeScript and Tailwind CSS.
 
-**[Try the live demo →](https://todo.alianzagyc.com)**
+**[Try the live demo →](https://todo.carlangas.dev)**
 
 | Light | Dark |
 | --- | --- |
